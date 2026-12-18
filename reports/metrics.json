@@ -1,0 +1,218 @@
+{
+  "distributions_table": [
+    {
+      "distribution": "Student-t",
+      "num_params": 3,
+      "log_likelihood": 5254.817,
+      "aic": -10503.634,
+      "bic": -10487.695,
+      "ks_statistic": 0.01782,
+      "ks_p_value": 0.72041
+    },
+    {
+      "distribution": "Laplace",
+      "num_params": 2,
+      "log_likelihood": 5253.413,
+      "aic": -10502.827,
+      "bic": -10492.2,
+      "ks_statistic": 0.01834,
+      "ks_p_value": 0.68707
+    },
+    {
+      "distribution": "Logistic",
+      "num_params": 2,
+      "log_likelihood": 5227.767,
+      "aic": -10451.534,
+      "bic": -10440.908,
+      "ks_statistic": 0.03806,
+      "ks_p_value": 0.02523
+    },
+    {
+      "distribution": "Normal",
+      "num_params": 2,
+      "log_likelihood": 5125.304,
+      "aic": -10246.607,
+      "bic": -10235.981,
+      "ks_statistic": 0.07499,
+      "ks_p_value": 0.0
+    }
+  ],
+  "clt_summary": [
+    {
+      "sample_size_n": 2,
+      "empirical_mean": 1.9774,
+      "theoretical_mean": 2.0,
+      "empirical_se": 1.41,
+      "theoretical_se": 1.4142,
+      "skewness": 1.3707,
+      "excess_kurtosis": 2.5504,
+      "jarque_bera_p": 0.0
+    },
+    {
+      "sample_size_n": 5,
+      "empirical_mean": 2.0101,
+      "theoretical_mean": 2.0,
+      "empirical_se": 0.9068,
+      "theoretical_se": 0.8944,
+      "skewness": 0.9125,
+      "excess_kurtosis": 1.0638,
+      "jarque_bera_p": 0.0
+    },
+    {
+      "sample_size_n": 15,
+      "empirical_mean": 2.0112,
+      "theoretical_mean": 2.0,
+      "empirical_se": 0.5239,
+      "theoretical_se": 0.5164,
+      "skewness": 0.5237,
+      "excess_kurtosis": 0.3948,
+      "jarque_bera_p": 0.0
+    },
+    {
+      "sample_size_n": 50,
+      "empirical_mean": 1.9911,
+      "theoretical_mean": 2.0,
+      "empirical_se": 0.2834,
+      "theoretical_se": 0.2828,
+      "skewness": 0.2572,
+      "excess_kurtosis": 0.0942,
+      "jarque_bera_p": 0.0
+    }
+  ],
+  "bootstrap_annualized_return": {
+    "observed_pct": 3.174,
+    "se_pct": 5.1833,
+    "ci_95_pct": [
+      -6.78,
+      13.5172
+    ]
+  },
+  "ab_outlier_audit": {
+    "n_valid": 7904,
+    "iqr_outliers": 263,
+    "iqr_outlier_pct": 3.33,
+    "mad_outliers": 147,
+    "mad_outlier_pct": 1.86,
+    "overlap_count": 147
+  },
+  "frequentist_ab": {
+    "control_n": 3965,
+    "treatment_n": 4035,
+    "control_conv_rate": 0.11803,
+    "treatment_conv_rate": 0.13507,
+    "absolute_lift": 0.01704,
+    "relative_lift_pct": 14.43,
+    "lift_ci_95_low": 0.00247,
+    "lift_ci_95_high": 0.0316,
+    "z_statistic": 2.2908,
+    "z_p_value": 0.021974,
+    "control_mean_rev": 6.8744,
+    "treatment_mean_rev": 7.8204,
+    "welch_t_stat": 1.8758,
+    "welch_p_value": 0.060717,
+    "mannwhitney_u_p_value": 0.022687
+  },
+  "bayesian_ab": {
+    "prob_treatment_beats_control": 0.98868,
+    "expected_lift": 0.017,
+    "lift_95_credible_interval": [
+      0.00234,
+      0.03152
+    ],
+    "expected_loss_if_shipped": 2.8e-05
+  },
+  "vif_table": [
+    {
+      "feature": "gdp_index",
+      "vif": 6.356
+    },
+    {
+      "feature": "industrial_output",
+      "vif": 6.347
+    },
+    {
+      "feature": "urbanization_pct",
+      "vif": 1.01
+    },
+    {
+      "feature": "renewable_share_pct",
+      "vif": 1.006
+    },
+    {
+      "feature": "electricity_price_usd",
+      "vif": 1.006
+    },
+    {
+      "feature": "temp_deviation_sq",
+      "vif": 1.005
+    }
+  ],
+  "ols_diagnostics": {
+    "r2": 0.95846,
+    "adj_r2": 0.95804,
+    "shapiro_p_value": 0.68124,
+    "breusch_pagan_p_value": 0.08062,
+    "durbin_watson": 1.7859,
+    "influential_obs_count": 33
+  },
+  "regularization_benchmark": [
+    {
+      "model": "Lasso (L1)",
+      "cv_rmse_mean": 6.3578,
+      "cv_rmse_std": 0.471,
+      "test_rmse": 5.9264,
+      "test_mae": 4.7072,
+      "test_r2": 0.96235,
+      "selected_alpha": 0.001
+    },
+    {
+      "model": "OLS",
+      "cv_rmse_mean": 6.3579,
+      "cv_rmse_std": 0.4706,
+      "test_rmse": 5.9265,
+      "test_mae": 4.7074,
+      "test_r2": 0.96234,
+      "selected_alpha": 0.0
+    },
+    {
+      "model": "Ridge (L2)",
+      "cv_rmse_mean": 6.3574,
+      "cv_rmse_std": 0.4732,
+      "test_rmse": 5.927,
+      "test_mae": 4.7062,
+      "test_r2": 0.96234,
+      "selected_alpha": 0.44062
+    },
+    {
+      "model": "ElasticNet (L1+L2)",
+      "cv_rmse_mean": 6.3599,
+      "cv_rmse_std": 0.4756,
+      "test_rmse": 5.9278,
+      "test_mae": 4.7051,
+      "test_r2": 0.96233,
+      "selected_alpha": 0.00202
+    }
+  ],
+  "var_cvar_table": [
+    {
+      "method": "Historical (Empirical)",
+      "var_95_pct": 1.2069,
+      "cvar_95_pct": 1.8049
+    },
+    {
+      "method": "Parametric Normal",
+      "var_95_pct": 1.2935,
+      "cvar_95_pct": 1.6253
+    },
+    {
+      "method": "Parametric Student-t (df=3.31)",
+      "var_95_pct": 1.1821,
+      "cvar_95_pct": 1.8867
+    },
+    {
+      "method": "Monte Carlo (Student-t, 100k)",
+      "var_95_pct": 1.1835,
+      "cvar_95_pct": 1.8642
+    }
+  ]
+}
